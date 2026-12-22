@@ -1,0 +1,15 @@
+# Credenciais: nunca versionar
+.env
+.env.*
+!.env.exemplo
+
+# Ambiente virtual e caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Sessões gravadas pelo adk web
+.adk/
+*.db
